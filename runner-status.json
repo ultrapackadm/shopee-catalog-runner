@@ -1,11 +1,11 @@
 {
   "status": "success",
-  "checked_at": "2026-11-20T06:59:44.638585-03:00",
-  "collected_at": "2026-11-20T06:59:09.808179-03:00",
+  "checked_at": "2026-11-22T06:44:14.826909-03:00",
+  "collected_at": "2026-11-22T06:43:35.845733-03:00",
   "offers": 249,
-  "scripts": 1716,
-  "pending_models": 6,
+  "scripts": 1724,
+  "pending_models": 5,
   "publishing_enabled": false,
-  "run_url": "https://github.com/ultrapackadm/shopee-catalog-runner/actions/runs/44715263149",
+  "run_url": "https://github.com/ultrapackadm/shopee-catalog-runner/actions/runs/45008911942",
   "api_authentication_test": false
 }
