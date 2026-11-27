@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-22T06:44:14.833104-03:00",
+  "checked_at": "2026-11-27T07:50:06.153298-03:00",
   "production_enabled": false,
-  "prepared_jobs": 235,
+  "prepared_jobs": 233,
   "video_generation_enabled": false,
   "publication_enabled": false,
   "review_required": true,
